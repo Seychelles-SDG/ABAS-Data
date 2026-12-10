@@ -341,6 +341,9 @@ translations:
   # This pulls in translations from a local 'translations' folder.
   - class: TranslationInputYaml
     source: translations
+  - class: TranslationInputSdmx
+    source: https://raw.githubusercontent.com/Seychelles-SDG/Data/refs/heads/develop/datastructure.xml
+
     
 # Reporting status extra fields
 # -----------------------------
