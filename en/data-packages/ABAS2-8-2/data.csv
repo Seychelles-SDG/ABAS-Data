@@ -1,7 +1,7 @@
-Year,SERIES,REF_AREA,SEX,EDUCATION_LEV,UNIT_MEASURE,Value
-2020,SE_TOT_CPLR,,,ISCED11_1,PT,97.5
-2020,SE_TOT_CPLR,,M,ISCED11_1,PT,97.7
-2020,SE_TOT_CPLR,,F,ISCED11_1,PT,97.4
-2020,SE_TOT_CPLR,,,ISCED11_3,PT,84.3
-2020,SE_TOT_CPLR,,M,ISCED11_3,PT,85.8
-2020,SE_TOT_CPLR,,F,ISCED11_3,PT,83.0
+Year,SERIES,Reference area,Sex,Education level,UNIT_MEASURE,Value
+2020,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,Primary education,Percent,97.5
+2020,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,Primary education,Percent,97.7
+2020,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,Primary education,Percent,97.4
+2020,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,,Upper secondary education,Percent,84.3
+2020,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Male,Upper secondary education,Percent,85.8
+2020,"Completion rate, by sex, location, wealth quintile and education level (%) [4.1.2]",,Female,Upper secondary education,Percent,83.0
