@@ -69,10 +69,10 @@ inputs:
 
 #  for data in remote xml (SDMX) files
   - class: InputSdmxMl_StructureSpecific
-    source: SDG SOURCE XML FILE
-    dsd: SDG SOURCE DSD
+    source: https://raw.githubusercontent.com/Seychelles-SDG/Data/refs/heads/develop/data/actual_sdg.xml
+    dsd: https://raw.githubusercontent.com/Seychelles-SDG/Data/refs/heads/develop/datastructure.xml
     dimension_map:
-      REF_AREA|[COUNTRYCODE]: ''
+      REF_AREA|SC: ''
     drop_dimensions:
       - FREQ
       - REPORTING_TYPE
@@ -85,7 +85,9 @@ inputs:
     import_observation_attributes: false
     import_codes: true
     indicator_id_map:
-     'SDG INDICATOR CODE': ABASCODE
+     'SE_TOT_CPLR': ABAS2-8-2
+     'SE_ADT_EDUCTRN': ABAS2-9-1
+     
 
 skip_indicators:
   - 1.1.1
