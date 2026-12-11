@@ -69,7 +69,7 @@ inputs:
 
 #  for data in remote xml (SDMX) files
   - class: InputSdmxMl_StructureSpecific
-    source: https://raw.githubusercontent.com/Seychelles-SDG/Data/refs/heads/develop/data/actual_sdg.xml
+    source: https://raw.githubusercontent.com/Seychelles-SDG/Data/refs/heads/develop/data/time_series_sdg.xml
     dsd: https://raw.githubusercontent.com/Seychelles-SDG/Data/refs/heads/develop/datastructure.xml
     dimension_map:
       REF_AREA|SC: ''
